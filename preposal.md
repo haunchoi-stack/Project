@@ -1,4 +1,4 @@
-Preproposal
+preposal
 What idea(s) do you have for your final project?
 I'm thinking about making a password strength checker using Python. The program would check passwords based on their length, numbers, and special characters and give feedback on how strong they are.
 
