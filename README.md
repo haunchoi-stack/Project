@@ -41,3 +41,7 @@ Technologies Used
 - Loops
 - Conditional statements
 - User input
+
+  VIDEO
+
+  https://youtu.be/ekF9J9S4Exw
